@@ -1,6 +1,6 @@
 cask "qwerky" do
-  version "0.1.0"
-  sha256 "35ea345c560bf4e6569470a202c975c5166914ef20fffc16fc48f9c171805fcd"
+  version "0.2.0"
+  sha256 "6d379fd545b1490ee410a9d4a0b5a771cab57737950f8d3ae15163ea47d79251"
 
   url "https://github.com/jefkoslowski/Qwerky/releases/download/v#{version}/Qwerky.dmg"
   name "Qwerky"
