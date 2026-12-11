@@ -5,7 +5,7 @@ cask "qwerky" do
   url "https://github.com/jefkoslowski/Qwerky/releases/download/v#{version}/Qwerky.dmg"
   name "Qwerky"
   desc "Keyboard launcher for apps, files and plugins"
-  homepage "https://github.com/jefkoslowski/Qwerky"
+  homepage "https://jefkoslowski.github.io/Qwerky/"
 
   auto_updates true
   depends_on arch: :arm64
