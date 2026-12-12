@@ -1,6 +1,6 @@
 cask "qwerky" do
-  version "0.2.0"
-  sha256 "6d379fd545b1490ee410a9d4a0b5a771cab57737950f8d3ae15163ea47d79251"
+  version "0.3.0"
+  sha256 "394755ec7444b7f98a19bfcdd6d3540c475850855682919e55680ad322aa03f3"
 
   url "https://github.com/jefkoslowski/Qwerky/releases/download/v#{version}/Qwerky.dmg"
   name "Qwerky"
@@ -8,7 +8,6 @@ cask "qwerky" do
   homepage "https://jefkoslowski.github.io/Qwerky/"
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sequoia
 
   app "Qwerky.app"
