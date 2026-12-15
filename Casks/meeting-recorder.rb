@@ -13,8 +13,11 @@ cask "meeting-recorder" do
   app "Meeting Recorder.app"
 
   zap trash: [
+    "~/Library/Application Support/FluidAudio/Models/nemotron-3-diarization",
+    "~/Library/Application Support/FluidAudio/Models/parakeet-tdt-0.6b-v3",
     "~/Library/Application Support/Meeting Recorder",
     "~/Library/Caches/io.github.jefkoslowski.meetingrecorder",
+    "~/Library/HTTPStorages/io.github.jefkoslowski.meetingrecorder",
     "~/Library/Logs/Meeting Recorder",
     "~/Library/Preferences/io.github.jefkoslowski.meetingrecorder.plist",
   ]
