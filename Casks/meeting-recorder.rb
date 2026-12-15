@@ -1,0 +1,32 @@
+cask "meeting-recorder" do
+  version "0.1.0"
+  sha256 "b282bdcf4383433d8dd6dfd88818c9cc553ed06a7f5b30bec509d263d2c16e1f"
+
+  url "https://github.com/jefkoslowski/MeetingRecorder/releases/download/v#{version}/Meeting-Recorder.dmg"
+  name "Meeting Recorder"
+  desc "Record meetings and transcribe them locally, with speakers and chapters"
+  homepage "https://jefkoslowski.github.io/MeetingRecorder/"
+
+  auto_updates true
+  depends_on macos: :tahoe
+
+  app "Meeting Recorder.app"
+
+  zap trash: [
+    "~/Library/Application Support/Meeting Recorder",
+    "~/Library/Caches/io.github.jefkoslowski.meetingrecorder",
+    "~/Library/Logs/Meeting Recorder",
+    "~/Library/Preferences/io.github.jefkoslowski.meetingrecorder.plist",
+  ]
+
+  caveats <<~EOS
+    Meeting Recorder is signed with its own certificate and is not notarized by Apple,
+    so macOS blocks the first open. To allow it once:
+
+      1. Open Meeting Recorder. When macOS says it cannot verify the app, click Done.
+      2. Open System Settings > Privacy & Security, find the message about
+         Meeting Recorder, and click Open Anyway. Enter your Mac password if asked.
+
+    On macOS 15 and later, Control-click > Open does not bypass this check.
+  EOS
+end
