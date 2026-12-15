@@ -26,6 +26,7 @@ cask "meeting-recorder" do
       1. Open Meeting Recorder. When macOS says it cannot verify the app, click Done.
       2. Open System Settings > Privacy & Security, find the message about
          Meeting Recorder, and click Open Anyway. Enter your Mac password if asked.
+      3. On the next warning, click Open Anyway again.
 
     On macOS 15 and later, Control-click > Open does not bypass this check.
   EOS
