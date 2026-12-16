@@ -1,6 +1,6 @@
 cask "meeting-recorder" do
-  version "0.1.0"
-  sha256 "b282bdcf4383433d8dd6dfd88818c9cc553ed06a7f5b30bec509d263d2c16e1f"
+  version "0.1.1"
+  sha256 "1aff2ac6dc424fe9347552fee8a89c52e2ae5bf1e45e235abf6000af08bb5839"
 
   url "https://github.com/jefkoslowski/MeetingRecorder/releases/download/v#{version}/Meeting-Recorder.dmg"
   name "Meeting Recorder"
